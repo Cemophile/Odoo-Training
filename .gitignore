@@ -1,0 +1,9 @@
+*.pyc
+*.pyo
+__pycache__/
+.DS_Store
+
+
+odoo19/
+__pycache__/
+*.pyc
